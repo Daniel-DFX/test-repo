@@ -1,0 +1,11 @@
+{
+  "name": "test-repo",
+  "version": "1.0.0",
+  "description": "Sum helper with tests",
+  "main": "src/sum.js",
+  "scripts": {
+    "test": "node --test"
+  },
+  "license": "UNLICENSED",
+  "private": true
+}
